@@ -1,5 +1,5 @@
 # Alpha-Stock-Market-Analytics
-Alpha Stock Market Analytics Project using Excel, MySQL, SQL, and Tableau. Analysed  Alpha stock market performance, company market capitalization, trading activities, portfolio returns, trader performance, order execution, realized profits, and dividend yields through SQL queries and interactive Tableau dashboards.
+Alpha Stock Market Analytics Project using Excel, MySQL, SQL, and Tableau. Analysed  Alpha stock market performance, company market capitalisation, trading activities, portfolio returns, trader performance, order execution, realized profits, and dividend yields through SQL queries and interactive Tableau dashboards.
 # Stock Market Analytics | End-to-End Data Analytics Project
 
 ## Project Overview
@@ -13,7 +13,7 @@ The project includes 13 Key Performance Indicators (KPIs) to evaluate market tre
 ## Project Objectives
 
 - Analyse the overall stock market performance.
-- Evaluate company-wise market capitalization.
+- Evaluate company-wise market capitalisation.
 - Identify top-performing sectors.
 - Analyse average daily trading volume.
 - Calculate portfolio value and portfolio return percentage.
@@ -45,7 +45,7 @@ The project includes 13 Key Performance Indicators (KPIs) to evaluate market tre
 
 ### Market Performance
 1. Total Number of Companies
-2. Total Market Capitalization
+2. Total Market Capitalisation
 3. Average Daily Trading Volume
 4. Top-Performing Sector
 
@@ -64,7 +64,7 @@ The project includes 13 Key Performance Indicators (KPIs) to evaluate market tre
 
 ## Key Analysis Areas
 
-- Company-wise market capitalization.
+- Company-wise market capitalisation.
 - Sector-wise market performance.
 - Trading volume analysis.
 - Portfolio valuation and returns.
@@ -77,11 +77,11 @@ The project includes 13 Key Performance Indicators (KPIs) to evaluate market tre
 ## Business Recommendations
 
 - Diversify portfolios to reduce dependence on a limited number of companies or sectors.
-- Analyze successful trader performance to identify effective trading practices.
+- Analyse successful trader performance to identify effective trading practices.
 - Monitor trading activity during periods of declining market participation.
 - Evaluate order execution efficiency.
 - Track portfolio returns and realized profits.
-- Analyze sector performance to understand market opportunities.
+- Analyse sector performance to understand market opportunities.
 
 ## Project Outcome
 
